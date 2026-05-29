@@ -103,6 +103,7 @@ export default function App() {
                   name={`event-registration-${event.id}`}
                   method="POST"
                   data-netlify="true"
+                  action="/"
                   style={{ marginBottom: "20px" }}
                 >
                   <input type="hidden" name="form-name" value={`event-registration-${event.id}`} />
